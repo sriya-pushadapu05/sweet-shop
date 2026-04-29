@@ -186,13 +186,6 @@ OR using TestNG:
 * Enhance reporting with logs
 
 ---
-
-## 👩‍💻 Author
-
-**Deepika Kantheti**
-
----
-
 ## 🎉 Conclusion
 
 This project demonstrates a complete automation framework with real-world testing practices, including handling dynamic elements, alerts, conditional validations, and structured test design.
